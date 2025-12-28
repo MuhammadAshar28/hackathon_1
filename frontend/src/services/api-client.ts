@@ -59,7 +59,7 @@ class ApiClient {
     } catch (error: any) {
       // Handle network errors and timeouts
       if (error.name === 'AbortError') {
-        return { error: 'Request timed out. Please check your connection and try again.' };
+        return { error: 'Render server is curently shutdown,upgrade plan or wait for server starting.' };
       } else if (error.message && error.message.includes('fetch')) {
         return { error: 'Network error: Unable to connect to the server. Please check your connection.' };
       } else {
